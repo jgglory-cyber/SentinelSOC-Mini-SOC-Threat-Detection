@@ -75,3 +75,12 @@ Focus: Blue Team | SOC Operations | Python
 ⸻
 
 SentinelSOC – Learning. Analysing. Detecting.
+## Project Screenshots
+
+### Security Dashboard
+
+![SentinelSOC Security Dashboard](screenshots/IMG_3203.png)
+
+### Security Incident Report
+
+![SentinelSOC Incident Report](screenshots/IMG_3204.png)
